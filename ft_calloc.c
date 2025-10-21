@@ -6,7 +6,7 @@
 /*   By: polina <polina@student.codam.nl>             +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/21 11:24:33 by polina        #+#    #+#                 */
-/*   Updated: 2025/10/21 12:43:51 by polina        ########   odam.nl         */
+/*   Updated: 2025/10/21 16:03:26 by polina        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 
 void	*ft_calloc(size_t count, size_t size)
 {
-	char			*mem;
+	char	*mem;
 	
 	mem = malloc(count * size);
 	if (mem == NULL)

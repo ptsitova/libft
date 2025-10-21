@@ -6,11 +6,13 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/14 08:30:09 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/21 15:28:35 by polina        ########   odam.nl         */
+/*   Updated: 2025/10/21 17:18:12 by polina        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+#include "tests/tests.h"
+
 #include <string.h>
 
 int	main(int argc, char const *argv[])
@@ -77,6 +79,9 @@ int	main(int argc, char const *argv[])
 	}
 	if (argc == 1 || strcmp("strrchr", argv[1]) == 0) {
 		ft_strrchr_test();
+	}
+	if (argc == 1 || strcmp("substr", argv[1]) == 0) {
+		ft_substr_test();
 	}
 	if (argc == 1 || strcmp("tolower", argv[1]) == 0) {
 		ft_tolower_test();

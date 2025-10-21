@@ -6,14 +6,11 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/13 12:39:45 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/20 09:24:08 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/21 15:59:34 by polina        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
-// #include <bsd/string.h>
-#include <string.h>
-#include <stdio.h>
-#include "../libft.h"
+#include "tests.h"
 
 int	ft_strlcpy_test(void)
 {

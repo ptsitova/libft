@@ -6,13 +6,11 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/13 12:42:58 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/20 15:01:53 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/21 15:59:48 by polina        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
-#include <string.h>
-#include "../libft.h"
+#include "tests.h"
 
 int	ft_strncmp_test(void)
 {

@@ -6,14 +6,11 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/20 13:10:00 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/21 15:27:28 by polina        ########   odam.nl         */
+/*   Updated: 2025/10/21 15:46:41 by polina        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
-#include <string.h>
-#include <stdlib.h>
-#include "../libft.h"
+#include "tests.h"
 
 void strnstr_start_of_needle_overlap()
 {

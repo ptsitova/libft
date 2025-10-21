@@ -6,7 +6,7 @@
 #    By: ptsitova <ptsitova@student.codam.nl>         +#+                      #
 #                                                    +#+                       #
 #    Created: 2025/10/14 08:30:18 by ptsitova      #+#    #+#                  #
-#    Updated: 2025/10/21 13:18:50 by polina        ########   odam.nl          #
+#    Updated: 2025/10/21 15:51:24 by polina        ########   odam.nl          #
 #                                                                              #
 # **************************************************************************** #
 
@@ -19,6 +19,16 @@ CC = cc
 CFLAGS = -Wall -Werror -Wextra
 RM = rm -f
 NAME = libft.a
+# -l[name] = link the library called [name]
+#            !!! the `lib` and `.a` parts are assumed by the linker
+#            !!! so the actual library name of `libft.a` is `ft`
+# -L[path] = the search path for where the compiler can search for libraries
+# -I[path] = the search path for where the compiler can search for header files
+LIBS = libft.h -I. -lft -L.
+UNAME_S := $(shell uname -s)
+ifeq ($(UNAME_S),Linux)
+	LIBS += -lbsd
+endif
 
 SRC = ft_atoi.c ft_bzero.c ft_calloc.c ft_isalnum.c ft_isalpha.c ft_isascii.c ft_isdigit.c ft_isprint.c \
 ft_memchr.c ft_memcmp.c ft_memcpy.c ft_memmove.c ft_memset.c ft_strchr.c ft_strdup.c ft_strlcat.c ft_strlcpy.c \
@@ -71,10 +81,6 @@ re: fclean
 ## tests
 # create a list of test files + a main.c
 TEST_FILES = $(addprefix tests/, $(SRC:.c=_test.c)) main.c
-# -l[name] = link the library called [name]
-#            !!! the `lib` and `.a` parts are assumed by the linker
-#            !!! so the actual library name of `libft.a` is `ft`
-# -L[path] = the search path for where the compiler can search for libraries
-# -I[path] = the search path for where the compiler can search for header files
+
 test: $(NAME)
-	$(CC) $(CFLAGS) $(TEST_FILES) libft.h -lft -L. -I.
+	$(CC) $(CFLAGS) $(TEST_FILES) $(LIBS) tests.h

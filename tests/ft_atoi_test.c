@@ -6,13 +6,11 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/20 15:38:56 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/20 16:10:34 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/21 15:54:53 by polina        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
-#include "../libft.h"
-#include <stdlib.h>
+#include "tests.h"
 
 int	ft_atoi_test(void)
 {

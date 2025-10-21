@@ -6,13 +6,11 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/20 09:54:47 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/20 10:31:57 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/21 15:59:04 by polina        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <string.h>
-#include "../libft.h"
-#include <stdio.h>
+#include "tests.h"
 
 int	ft_strchr_test(void)
 {

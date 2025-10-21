@@ -6,13 +6,11 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/14 14:04:41 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/20 09:36:43 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/21 16:00:20 by polina        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
-#include <ctype.h>
-#include "../libft.h"
+#include "tests.h"
 
 int	ft_toupper_test(void)
 {

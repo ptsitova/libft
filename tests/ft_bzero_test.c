@@ -6,13 +6,11 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/13 12:24:14 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/21 12:14:08 by polina        ########   odam.nl         */
+/*   Updated: 2025/10/21 15:56:48 by polina        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
-#include <strings.h>
-#include "../libft.h"
+#include "tests.h"
 
 void replace_nulls_with_zeros(char* str, size_t slen)
 {

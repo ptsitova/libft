@@ -6,15 +6,11 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/13 12:38:19 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/20 09:16:29 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/21 15:59:25 by polina        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
-// #include <bsd/string.h>
-#include <string.h>
-#include <stdio.h>
-#include <stdlib.h>
-#include "../libft.h"
+#include "tests.h"
 
 int	ft_strlcat_test(void)
 {	

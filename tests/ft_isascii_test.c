@@ -6,13 +6,11 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/13 12:26:37 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/16 16:44:34 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/21 15:57:54 by polina        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
-#include <ctype.h>
-#include "../libft.h"
+#include "tests.h"
 
 int	ft_isascii_test(void)
 {

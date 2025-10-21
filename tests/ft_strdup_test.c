@@ -6,14 +6,11 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/20 17:22:45 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/21 11:58:47 by polina        ########   odam.nl         */
+/*   Updated: 2025/10/21 15:59:15 by polina        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../libft.h"
-#include <string.h>
-#include <stdlib.h>
-#include <stdio.h>
+#include "tests.h"
 
 int	ft_strdup_test(void)
 {

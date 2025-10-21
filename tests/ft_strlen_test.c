@@ -6,13 +6,11 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/13 12:41:23 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/20 09:28:09 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/21 15:59:40 by polina        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
-#include <string.h>
-#include "../libft.h"
+#include "tests.h"
 
 int	ft_strlen_test(void)
 {

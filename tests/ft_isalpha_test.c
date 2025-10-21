@@ -6,13 +6,11 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/13 11:57:09 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/16 15:57:31 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/21 15:57:46 by polina        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdio.h>
-#include <ctype.h>
-#include "../libft.h"
+#include "tests.h"
 
 int	ft_isalpha_test(void)
 {

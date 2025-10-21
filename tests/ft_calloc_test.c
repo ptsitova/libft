@@ -6,13 +6,11 @@
 /*   By: polina <polina@student.codam.nl>             +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/21 11:28:16 by polina        #+#    #+#                 */
-/*   Updated: 2025/10/21 12:44:10 by polina        ########   odam.nl         */
+/*   Updated: 2025/10/21 15:56:59 by polina        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../libft.h"
-#include <stdio.h>
-#include <stdlib.h>
+#include "tests.h"
 
 void replace_null_with_zero(char* str, size_t slen)
 {

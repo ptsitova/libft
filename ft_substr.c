@@ -3,10 +3,10 @@
 /*                                                        ::::::::            */
 /*   ft_substr.c                                        :+:    :+:            */
 /*                                                     +:+                    */
-/*   By: polina <polina@student.codam.nl>             +#+                     */
+/*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
-/*   Created: 2025/10/21 16:04:23 by polina        #+#    #+#                 */
-/*   Updated: 2025/10/21 18:06:58 by polina        ########   odam.nl         */
+/*   Created: 2025/10/21 16:04:23 by ptsitova      #+#    #+#                 */
+/*   Updated: 2025/10/21 18:21:05 by ptsitova      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 

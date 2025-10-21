@@ -3,12 +3,13 @@
 /*                                                        ::::::::            */
 /*   ft_substr_test.c                                   :+:    :+:            */
 /*                                                     +:+                    */
-/*   By: polina <polina@student.codam.nl>             +#+                     */
+/*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
-/*   Created: 2025/10/21 16:05:18 by polina        #+#    #+#                 */
-/*   Updated: 2025/10/21 18:06:41 by polina        ########   odam.nl         */
+/*   Created: 2025/10/21 18:19:33 by ptsitova      #+#    #+#                 */
+/*   Updated: 2025/10/21 18:19:34 by ptsitova      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
+
 
 #include "tests.h"
 

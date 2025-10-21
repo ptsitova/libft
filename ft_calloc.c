@@ -3,10 +3,10 @@
 /*                                                        ::::::::            */
 /*   ft_calloc.c                                        :+:    :+:            */
 /*                                                     +:+                    */
-/*   By: polina <polina@student.codam.nl>             +#+                     */
+/*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
-/*   Created: 2025/10/21 11:24:33 by polina        #+#    #+#                 */
-/*   Updated: 2025/10/21 16:03:26 by polina        ########   odam.nl         */
+/*   Created: 2025/10/21 11:24:33 by ptsitova      #+#    #+#                 */
+/*   Updated: 2025/10/21 18:21:05 by ptsitova      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 

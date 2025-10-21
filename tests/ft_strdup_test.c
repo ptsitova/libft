@@ -6,7 +6,7 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/20 17:22:45 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/20 18:04:48 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/21 11:58:47 by polina        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,7 +26,7 @@ int	ft_strdup_test(void)
 	
 	printf("source   : %s\n\n", str);
 	result = strdup(str);
-	printf("strdup   : %s\n", strdup(str));
+	printf("strdup   : %s\n", result);
 	free(result);
 	result = ft_strdup(str);
 	printf("ft_strdup: %s\n", result);

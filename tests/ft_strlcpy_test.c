@@ -10,7 +10,8 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <bsd/string.h>
+// #include <bsd/string.h>
+#include <string.h>
 #include <stdio.h>
 #include "../libft.h"
 
@@ -34,7 +35,7 @@ int	ft_strlcpy_test(void)
 	n = 16;
 	printf("bytes [n]  : %zu\n\n", n);
 	
-	printf("strlcpy    : %zu [%s]\n", strlcpy(dest2, src, n), dest2);
+	// printf("strlcpy    : %zu [%s]\n", strlcpy(dest2, src, n), dest2);
 	printf("ft_strlcpy : %zu [%s]\n", ft_strlcpy(dest1, src, n), dest1);
 
 	printf("------------------------------\n\n");

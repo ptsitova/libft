@@ -6,7 +6,7 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/13 12:24:14 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/16 15:57:49 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/21 12:14:08 by polina        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 #include <strings.h>
 #include "../libft.h"
 
-void replaceNullWithUnderscore(char* str, size_t slen)
+void replace_nulls_with_zeros(char* str, size_t slen)
 {
 	size_t	i;
 
@@ -51,9 +51,9 @@ int	ft_bzero_test(void)
 	ft_bzero(str2 + 2, n);
 	printf("ft_bzero : %s\n\n", str2);
 	
-	replaceNullWithUnderscore(str1, slen);
+	replace_nulls_with_zeros(str1, slen);
 	printf("check_sys: %s\n", str1);
-	replaceNullWithUnderscore(str2, slen);
+	replace_nulls_with_zeros(str2, slen);
 	printf("check_ft : %s\n", str2);
 	
 	printf("------------------------------\n\n");

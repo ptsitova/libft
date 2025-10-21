@@ -6,7 +6,7 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/14 11:44:39 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/20 17:24:58 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/21 11:33:00 by polina        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,6 +19,7 @@
 
 int		ft_atoi(const char *nptr);
 void	ft_bzero(void *s, size_t n);
+void	*ft_calloc(size_t count, size_t size);
 int		ft_isalnum(int c);
 int 	ft_isalpha(int c);
 int		ft_isascii(int c);
@@ -44,6 +45,7 @@ int		ft_tolower(int c);
 
 int	ft_atoi_test();
 int	ft_bzero_test();
+int	ft_calloc_test();
 int	ft_isalnum_test();
 int	ft_isalpha_test();
 int	ft_isascii_test();

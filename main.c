@@ -6,35 +6,83 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/14 08:30:09 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/20 17:23:18 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/21 15:28:35 by polina        ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+#include <string.h>
 
-int	main(void)
+int	main(int argc, char const *argv[])
 {
-	ft_atoi_test();
-	ft_bzero_test();
-	ft_isalnum_test();
-	ft_isalpha_test();
-	ft_isascii_test();
-	ft_isdigit_test();
-	ft_isprint_test();
-	ft_memchr_test();
-	ft_memcmp_test();
-	ft_memcpy_test();
-	ft_memmove_test();
-	ft_memset_test();
-	ft_strchr_test();
-	ft_strdup_test();
-	ft_strlcat_test();
-	ft_strlcpy_test();
-	ft_strlen_test();
-	ft_strncmp_test();
-	// ft_strnstr_test();
-	ft_strrchr_test();
-	ft_tolower_test();
-	ft_toupper_test();
+	if (argc == 1 || strcmp("atoi", argv[1]) == 0) {
+		ft_atoi_test();	
+	}
+	if (argc == 1 || strcmp("bzero", argv[1]) == 0) {
+		ft_bzero_test();
+	}
+	if (argc == 1 || strcmp("calloc", argv[1]) == 0) {
+		ft_calloc_test();
+	}
+	if (argc == 1 || strcmp("isalnum", argv[1]) == 0) {
+		ft_isalnum_test();
+	}
+	if (argc == 1 || strcmp("isalpha", argv[1]) == 0) {
+		ft_isalpha_test();
+	}
+	if (argc == 1 || strcmp("isascii", argv[1]) == 0) {
+		ft_isascii_test();
+	}
+	if (argc == 1 || strcmp("isdigit", argv[1]) == 0) {
+		ft_isdigit_test();
+	}
+	if (argc == 1 || strcmp("isprint", argv[1]) == 0) {
+		ft_isprint_test();
+	}
+	if (argc == 1 || strcmp("memchr", argv[1]) == 0) {
+		ft_memchr_test();
+	}
+	if (argc == 1 || strcmp("memcmp", argv[1]) == 0) {
+		ft_memcmp_test();
+	}
+	if (argc == 1 || strcmp("memcpy", argv[1]) == 0) {
+		ft_memcpy_test();
+	}
+	if (argc == 1 || strcmp("memmove", argv[1]) == 0) {
+		ft_memmove_test();
+	}
+	if (argc == 1 || strcmp("memset", argv[1]) == 0) {
+		ft_memset_test();
+	}
+	if (argc == 1 || strcmp("strchr", argv[1]) == 0) {
+		ft_strchr_test();
+	}
+	if (argc == 1 || strcmp("strdup", argv[1]) == 0) {
+		ft_strdup_test();
+	}
+	if (argc == 1 || strcmp("strlcat", argv[1]) == 0) {
+		ft_strlcat_test();
+	}
+	if (argc == 1 || strcmp("strlcpy", argv[1]) == 0) {
+		ft_strlcpy_test();
+	}
+	if (argc == 1 || strcmp("strlen", argv[1]) == 0) {
+		ft_strlen_test();
+	}
+	if (argc == 1 || strcmp("strncmp", argv[1]) == 0) {
+		ft_strncmp_test();
+	}
+	if (argc == 1 || strcmp("strnstr", argv[1]) == 0) {
+		ft_strnstr_test();
+	}
+	if (argc == 1 || strcmp("strrchr", argv[1]) == 0) {
+		ft_strrchr_test();
+	}
+	if (argc == 1 || strcmp("tolower", argv[1]) == 0) {
+		ft_tolower_test();
+	}
+	if (argc == 1 || strcmp("toupper", argv[1]) == 0) {
+		ft_toupper_test();
+	}
 	return (0);
 }

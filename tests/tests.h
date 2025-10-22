@@ -36,6 +36,7 @@ int	ft_strlen_test();
 int	ft_strncmp_test();
 int	ft_strnstr_test();
 int	ft_strrchr_test();
+int	ft_strtrim_test();
 int	ft_substr_test();
 int	ft_tolower_test();
 int	ft_toupper_test();

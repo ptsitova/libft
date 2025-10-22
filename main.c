@@ -6,7 +6,7 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/14 08:30:09 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/22 11:40:22 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/22 14:36:22 by ptsitova      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -82,6 +82,9 @@ int	main(int argc, char const *argv[])
 	}
 	if (argc == 1 || strcmp("strrchr", argv[1]) == 0) {
 		ft_strrchr_test();
+	}
+	if (argc == 1 || strcmp("strtrim", argv[1]) == 0) {
+		ft_strtrim_test();
 	}
 	if (argc == 1 || strcmp("substr", argv[1]) == 0) {
 		ft_substr_test();

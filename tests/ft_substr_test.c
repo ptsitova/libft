@@ -6,7 +6,7 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/21 18:19:33 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/21 18:19:34 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/22 12:09:38 by ptsitova      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,7 +25,7 @@ void substr_start_past_end()
 	printf("input    : [%s]\n", source);
 	// .* = max length modifier for the string [source], that is defined by [length] >>> prints max [length] characters of the string [source]
 	printf("expected : [(null)]\n");
-	printf("result   : [%s]\n\n", result);
+	printf("ft_substr: [%s]\n\n", result);
 
 	free(result);
 	free(source);
@@ -42,7 +42,7 @@ void substr_basic()
 	printf("input    : [%s]\n", source);
 	// .* = max length modifier for the string [source], that is defined by [length] >>> prints max [length] characters of the string [source]
 	printf("expected : [%.*s]\n", (int)length, &source[start]);
-	printf("result   : [%s]\n\n", result);
+	printf("ft_substr: [%s]\n\n", result);
 
 	// int isok = memcmp(result, &source[start], 10) == 0 
 	// 				&& result[10] == '\0';
@@ -63,7 +63,7 @@ void substr_length_longer_then_end_of_str()
 	result = ft_substr(source, start, length);
 	printf("input    : [%s]\n", source);
 	printf("expected : [%s]\n", &source[start]);
-	printf("result   : [%s]\n\n", result);
+	printf("ft_substr: [%s]\n\n", result);
 
 	free(result);
 	free(source);

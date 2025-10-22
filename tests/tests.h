@@ -29,6 +29,7 @@ int	ft_memmove_test();
 int	ft_memset_test();
 int	ft_strchr_test();
 int	ft_strdup_test();
+int	ft_strjoin_test();
 int	ft_strlcat_test();
 int	ft_strlcpy_test();
 int	ft_strlen_test();

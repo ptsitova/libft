@@ -4,20 +4,20 @@
 
 char	*ft_strjoin(char const *s1, char const *s2)
 {
-	const size_t	dlen = ft_strlen(s1);
-	const size_t	size_copy = ft_strlen(s2);
+	const size_t	length_s1 = ft_strlen(s1);
+	const size_t	length_s2 = ft_strlen(s2);
 	char			*mem;
 	
-	mem = malloc(dlen + size_copy +1);
+	mem = malloc(length_s1 + length_s2 +1);
 	if (mem == NULL)
 	{
 		return (NULL);
 	}
-	if (size_copy != 0) 
+	if (length_s2 != 0) 
 	{
-		ft_memcpy(mem, s1, dlen);
-		ft_memcpy(&mem[dlen], s2, size_copy);
-		mem[dlen + size_copy] = '\0';
+		ft_memcpy(mem, s1, length_s1);
+		ft_memcpy(&mem[length_s1], s2, length_s2);
+		mem[length_s1 + length_s2] = '\0';
 	}
 	return (mem);
 }

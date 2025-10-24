@@ -6,19 +6,19 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/21 16:04:23 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/21 18:21:05 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/24 12:17:33 by ptsitova      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 #include <stdlib.h>
 
-char *ft_substr(char const *s, unsigned int start, size_t len)
+char	*ft_substr(char const *s, unsigned int start, size_t len)
 {
 	char			*mem;
 	const size_t	length_from_start_pos = ft_strlen(&s[start]);
 	size_t			length_to_copy;
-	
+
 	if (start >= ft_strlen(s))
 	{
 		return (NULL);

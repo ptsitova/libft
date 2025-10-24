@@ -1,3 +1,14 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        ::::::::            */
+/*   ft_strtrim.c                                       :+:    :+:            */
+/*                                                     +:+                    */
+/*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
+/*                                                   +#+                      */
+/*   Created: 2025/10/23 09:01:29 by ptsitova      #+#    #+#                 */
+/*   Updated: 2025/10/23 09:01:35 by ptsitova      ########   odam.nl         */
+/*                                                                            */
+/* ************************************************************************** */
 
 #include "libft.h"
 #include <stdlib.h>
@@ -30,9 +41,3 @@ char	*ft_strtrim(char const *s1, char const *set)
 	mem[i] = '\0';
 	return (mem);
 }
-// Parameters 			s1: The string to be trimmed.
-// 					set: The string containing the set of characters to be removed.
-// Return Value 		The trimmed string. NULL if the allocation fails.
-// External Function 	malloc
-// Description 		allocates memory (using malloc) and returns a
-// copy of [s1] with characters from [set] removed from the beginning and the end.

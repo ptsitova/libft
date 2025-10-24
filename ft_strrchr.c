@@ -6,7 +6,7 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/20 10:37:08 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/20 12:26:36 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/24 12:19:35 by ptsitova      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,13 +17,13 @@ char	*ft_strrchr(const char *s, int c)
 	char	*mem_reverse;
 
 	mem_reverse = (char *)s + ft_strlen(s);
-	if(c == 0)
+	if (c == 0)
 	{
 		return (mem_reverse);
 	}
-	while(mem_reverse[-1])
+	while (mem_reverse[-1])
 	{
-		if(mem_reverse[0] == c)
+		if (mem_reverse[0] == c)
 		{
 			return (mem_reverse);
 		}

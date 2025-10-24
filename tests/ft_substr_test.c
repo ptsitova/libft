@@ -6,10 +6,9 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/21 18:19:33 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/22 12:09:38 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/23 09:26:55 by ptsitova      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
-
 
 #include "tests.h"
 
@@ -53,11 +52,11 @@ void substr_basic()
 }
 
 
-void substr_length_longer_then_end_of_str()
+void substr_length_longer_than_end_of_str()
 {
 	char 			*source	= strdup("abcdefghijklmnopqrstuvwxyz");
 	unsigned int	start = 20;
-	size_t			length = 500000;
+	size_t			length = 50000;
 	char			*result;
 
 	result = ft_substr(source, start, length);
@@ -75,7 +74,7 @@ int	ft_substr_test(void)
 	printf("    ft_substr                 - allocates memory (malloc) and returns a substring from the string [s]. The substring starts at index [start] and has a max length of [len]\n\n");
 
 	substr_basic();
-	substr_length_longer_then_end_of_str();
+	substr_length_longer_than_end_of_str();
 	substr_start_past_end();
 	
 	printf("------------------------------\n\n");

@@ -6,7 +6,7 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/23 09:02:24 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/24 12:17:04 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/28 10:26:25 by ptsitova      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,11 +24,8 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	{
 		return (NULL);
 	}
-	if (length_s2 != 0)
-	{
-		ft_memcpy(mem, s1, length_s1);
-		ft_memcpy(&mem[length_s1], s2, length_s2);
-		mem[length_s1 + length_s2] = '\0';
-	}
+	ft_memcpy(mem, s1, length_s1);
+	ft_memcpy(&mem[length_s1], s2, length_s2);
+	mem[length_s1 + length_s2] = '\0';
 	return (mem);
 }

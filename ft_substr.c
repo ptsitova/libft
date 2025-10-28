@@ -6,7 +6,7 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/21 16:04:23 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/24 12:17:33 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/28 11:57:30 by ptsitova      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 
 	if (start >= ft_strlen(s))
 	{
-		return (NULL);
+		len = 0;
 	}
 	length_to_copy = len;
 	if (length_from_start_pos <= len)

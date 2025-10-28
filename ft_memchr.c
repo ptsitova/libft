@@ -6,7 +6,7 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/20 12:03:12 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/24 12:25:00 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/27 17:21:54 by ptsitova      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,21 +14,19 @@
 
 void	*ft_memchr(const void *s, int c, size_t n)
 {
-	char	*mem;
+	unsigned char	*mem;
+	int				i;
 
-	mem = (char *)s;
-	if ((unsigned char)c == 0)
+	mem = (unsigned char *)s;
+	i = 0;
+	while (n > 0)
 	{
-		return (0);
-	}
-	while (mem[(unsigned char)n])
-	{
-		if (mem[0] == (unsigned char)c && n != 0)
+		if (mem[i] == (unsigned char)c)
 		{
-			return (mem);
+			return (&mem[i]);
 		}
-		mem++;
+		i++;
 		n--;
 	}
-	return (0);
+	return (NULL);
 }

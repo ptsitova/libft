@@ -6,7 +6,7 @@
 #    By: ptsitova <ptsitova@student.codam.nl>         +#+                      #
 #                                                    +#+                       #
 #    Created: 2025/10/14 08:30:18 by ptsitova      #+#    #+#                  #
-#    Updated: 2025/10/24 14:01:21 by ptsitova      ########   odam.nl          #
+#    Updated: 2025/10/28 17:25:48 by ptsitova      ########   odam.nl          #
 #                                                                              #
 # **************************************************************************** #
 
@@ -25,23 +25,25 @@ NAME = libft.a
 # -L[path] = the search path for where the compiler can search for libraries
 # -I[path] = the search path for where the compiler can search for header files
 LIBS = libft.h -I. -lft -L.
-UNAME_S := $(shell uname -s)
-ifeq ($(UNAME_S),Linux)
-	LIBS += -lbsd
-endif
 
 SRC = ft_atoi.c ft_bzero.c ft_calloc.c ft_isalnum.c ft_isalpha.c ft_isascii.c ft_isdigit.c ft_isprint.c ft_itoa.c \
-ft_memchr.c ft_memcmp.c ft_memcpy.c ft_memmove.c ft_memset.c ft_putchar_fd.c ft_putendl_fd.c ft_putnbr_fd.c ft_putstr_fd.c ft_split.c ft_strchr.c ft_strdup.c ft_striteri.c ft_strjoin.c ft_strlcat.c ft_strlcpy.c \
-ft_strlen.c ft_strmapi.c ft_strncmp.c ft_strnstr.c ft_strrchr.c ft_strtrim.c ft_substr.c ft_tolower.c ft_toupper.c
+ft_memchr.c ft_memcmp.c ft_memcpy.c ft_memmove.c ft_memset.c \
+ft_putchar_fd.c ft_putendl_fd.c ft_putnbr_fd.c ft_putstr_fd.c \
+ft_split.c ft_strchr.c ft_strdup.c ft_striteri.c ft_strjoin.c ft_strlcat.c ft_strlcpy.c \
+ft_strlen.c ft_strmapi.c ft_strncmp.c ft_strnstr.c ft_strrchr.c ft_strtrim.c ft_substr.c \
+ft_tolower.c ft_toupper.c
 
 # creates a list named OBJ with the same content as SRC, but changes .c to .o
 OBJ = $(addprefix objects/, $(SRC:.c=.o))
 DEPS = $(OBJ:.o=.d)
 
+SRC_B = ft_lstnew_bonus.c ft_lstadd_front_bonus.c ft_lstlast_bonus.c ft_lstsize_bonus.c
+
+OBJ_B = $(addprefix objects/, $(SRC_B:.c=.o))
+DEPS_B = $(OBJ_B:.o=.d)
+
 # all	- all target runs multiple targets, but in this case is used to compile everything for the library and archive it into libft.a
 all: $(NAME)
-
-LIST = abc.c def.c x.c.c space\ .c foo bar.cmake 
 
 # -include = Include all .d files (silently ignore if they don't exist yet)
 # include the contents of the dependency files created in the step below into this Makefile
@@ -66,9 +68,15 @@ objects/%.o : %.c | objects/
 $(NAME) : $(OBJ)
 	ar -rcsv $@ $^
 
+bonus: $(OBJ_B) bonus_done
+	ar -rcsv $@ $^
+	touch bonus_done
+
 clean:
 	$(RM) $(OBJ)
 	$(RM) $(DEPS)
+	$(RM) $(OBJ_B)
+	$(RM) $(DEPS_B)
 	$(RM) -r objects/
 	$(RM) libft.h.gch
 
@@ -81,6 +89,11 @@ re: fclean
 ## tests
 # create a list of test files + a main.c
 TEST_FILES = $(addprefix tests/, $(SRC:.c=_test.c)) main.c
+
+UNAME_S := $(shell uname -s)
+ifeq ($(UNAME_S),Linux)
+	LIBS += -lbsd
+endif
 
 test: $(NAME)
 	$(CC) $(CFLAGS) $(TEST_FILES) $(LIBS) tests/tests.h

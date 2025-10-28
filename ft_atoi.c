@@ -6,13 +6,13 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/20 15:39:24 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/23 15:12:05 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/28 10:09:27 by ptsitova      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	ft_skipspace(const char *str)
+static int	ft_skipspace(const char *str)
 {
 	int	i;
 
@@ -33,9 +33,13 @@ int	ft_atoi(const char *nptr)
 
 	sign = 1;
 	i = ft_skipspace(nptr);
-	if (nptr[i] == '-')
+	if (nptr[i] == '-' && (nptr[i + 1] >= '0' && nptr[i + 1] <= '9'))
 	{
 		sign = -1;
+		i++;
+	}
+	if (nptr[i] == '+')
+	{
 		i++;
 	}
 	number = 0;

@@ -6,7 +6,7 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/20 12:03:38 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/21 18:20:47 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/27 17:07:19 by ptsitova      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,19 +31,48 @@ int	ft_memchr_test(void)
 	printf("memchr       : %s\n", (char *)memchr(s, c, n));
 	printf("ft_memchr    : %s\n\n", (char *)ft_memchr(s, c, n));
 	c = 's';
-	n = 5;
+	n = 0;
 	printf("character [c]: %c\n", c);
 	printf("mem bytes [n]: %zu\n\n", n);
 	
 	printf("memchr       : %s\n", (char *)memchr(s, c, n));
 	printf("ft_memchr    : %s\n\n", (char *)ft_memchr(s, c, n));
 	c = 0;
-	n = 10;
+	n = 1;
 	printf("character [c]: %c\n", c);
 	printf("mem bytes [n]: %zu\n\n", n);
 	
 	printf("memchr       : %s\n", (char *)memchr(s, c, n));
 	printf("ft_memchr    : %s\n\n", (char *)ft_memchr(s, c, n));
+
+	c = 371;
+	n = 10;
+	printf("character [c]: %c\n\n", c);
+	printf("mem bytes [n]: %zu\n\n", n);
+	printf("strchr       : %s\n", (char *)memchr(s, c, n));
+	printf("ft_strchr    : %s\n\n", (char *)ft_memchr(s, c, n));
+
+	char t[] = {0, 1, 2 ,3 ,4 ,5};
+	/* 1 */ if (ft_memchr(t, 0, 0) == NULL)
+	{
+		printf("good 1 - [%s]\n", (char *)ft_memchr(t, 0, 0));
+	}
+	// /* 2 */ if (ft_memchr(t, 0, 1) == t)
+	// {
+		printf("good 2 - [%s]\n", (char *)ft_memchr(t, 0, 1));
+	// }
+	/* 3 */ if (ft_memchr(t, 2, 3) == t + 2)
+	{
+		printf("good 3 - [%s]\n", (char *)ft_memchr(t, 2, 3));
+	}
+	/* 4 */ if (ft_memchr(t, 6, 6) == NULL)
+	{
+		printf("good 4 - [%s]\n", (char *)ft_memchr(t, 6, 6));
+	}
+	/* 5 */ if (ft_memchr(t, 2 + 256, 3) == t + 2)
+	{
+		printf("good 5 - [%s]\n", (char *)ft_memchr(t, 2 + 256, 3));
+	} //Cast check
 	
 	printf("------------------------------\n\n");
 	return (0);

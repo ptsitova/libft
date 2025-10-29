@@ -6,7 +6,7 @@
 #    By: ptsitova <ptsitova@student.codam.nl>         +#+                      #
 #                                                    +#+                       #
 #    Created: 2025/10/14 08:30:18 by ptsitova      #+#    #+#                  #
-#    Updated: 2025/10/28 17:25:48 by ptsitova      ########   odam.nl          #
+#    Updated: 2025/10/29 21:29:51 by ptsitova      ########   odam.nl          #
 #                                                                              #
 # **************************************************************************** #
 
@@ -37,7 +37,8 @@ ft_tolower.c ft_toupper.c
 OBJ = $(addprefix objects/, $(SRC:.c=.o))
 DEPS = $(OBJ:.o=.d)
 
-SRC_B = ft_lstnew_bonus.c ft_lstadd_front_bonus.c ft_lstlast_bonus.c ft_lstsize_bonus.c
+SRC_B = ft_lstnew_bonus.c ft_lstadd_front_bonus.c ft_lstlast_bonus.c ft_lstsize_bonus.c \
+ft_lstadd_back_bonus.c ft_lstdelone_bonus.c ft_lstclear_bonus.c 
 
 OBJ_B = $(addprefix objects/, $(SRC_B:.c=.o))
 DEPS_B = $(OBJ_B:.o=.d)
@@ -52,25 +53,29 @@ all: $(NAME)
 # to know which files need the support of wich libraries or other files
 -include $(DEPS)
 
-objects/:
-	mkdir -p $@
-
 # generates all .o files in a new directory objects/ (also created here)
 # -MMD	- Generate a .d dependency file alongside each .o file (e.g., objects/file1.d)
 # -MP	- Add phony targets for each header to avoid errors if a header is deleted
-objects/%.o : %.c | objects/
+objects/%.o : %.c
 	$(CC) $(CFLAGS) -MMD -MP -c $< -o $@
+
+$(OBJ): | objects/
+$(OBJ_B): | objects/
+
+objects/:
+	mkdir -p $@
 
 # -r = replace or add files to the archive only replaces when files are newer than the current object file
 # -c = suppress message that archive was created
 # -s = create symbol table. It is sort of a table of contents for easier lookup where things are
 # -v = verbose version of an operation, display additional information, such as filenames processed
 $(NAME) : $(OBJ)
+	echo "NAME target"
 	ar -rcsv $@ $^
 
-bonus: $(OBJ_B) bonus_done
-	ar -rcsv $@ $^
-	touch bonus_done
+bonus: $(OBJ_B) | $(NAME)
+	touch bonus
+	ar -rcsv $(NAME) $^
 
 clean:
 	$(RM) $(OBJ)
@@ -79,6 +84,7 @@ clean:
 	$(RM) $(DEPS_B)
 	$(RM) -r objects/
 	$(RM) libft.h.gch
+	$(RM) bonus
 
 fclean: clean
 	$(RM) $(NAME)
@@ -88,7 +94,7 @@ re: fclean
 
 ## tests
 # create a list of test files + a main.c
-TEST_FILES = $(addprefix tests/, $(SRC:.c=_test.c)) main.c
+TEST_FILES = $(addprefix tests/, $(SRC:.c=_test.c)) tests/main.c
 
 UNAME_S := $(shell uname -s)
 ifeq ($(UNAME_S),Linux)
@@ -96,4 +102,6 @@ ifeq ($(UNAME_S),Linux)
 endif
 
 test: $(NAME)
-	$(CC) $(CFLAGS) $(TEST_FILES) $(LIBS) tests/tests.h
+	$(CC) $(CFLAGS) $(TEST_FILES) $(LIBS) -g3 -fsanitize=address tests/tests.h
+
+.PHONY: clean fclean re all

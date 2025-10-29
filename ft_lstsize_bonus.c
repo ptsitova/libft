@@ -6,14 +6,14 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/28 12:53:06 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/28 17:38:55 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/29 09:39:57 by ptsitova      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 #include <stdio.h>
 
-int ft_lstsize_bonus(t_list *lst)
+int ft_lstsize(t_list *lst)
 {
 	int		i;
 	t_list	*current;

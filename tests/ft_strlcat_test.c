@@ -6,7 +6,7 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/13 12:38:19 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/27 18:05:58 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/29 09:24:12 by ptsitova      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,7 +42,9 @@ int	ft_strlcat_test(void)
 	memset(de, 'C', 5);
 	memset(de1, 'C', 5);
 	char * sr = (char *)"AAAAAAAAA";
+#ifdef linux
 	printf("strlcat    : %zu [%s]\n", strlcat(de, sr, -1), de);
+#endif
 	printf("ft_strlcat : %zu [%s]\n\n", ft_strlcat(de1, sr, -1), de1);
 
 	char sss[20];

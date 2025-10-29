@@ -6,7 +6,7 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/13 12:39:45 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/27 18:15:55 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/29 10:32:18 by ptsitova      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,8 +17,8 @@ int	ft_strlcpy_test(void)
 {
 	const char	src[] = "Have a nice day!";
 	const char	empt[] = "";
-	char		dest1[] = "Hello people. ";
-	char		dest2[] = "Hello people. ";
+	char		dest1[31] = "Hello people. ";
+	char		dest2[31] = "Hello people. ";
 	size_t		n = 0;
 
 	printf("------------------------------\n");
@@ -33,13 +33,15 @@ int	ft_strlcpy_test(void)
 	printf("ft_strlcpy : %zu [%s]\n\n", ft_strlcpy(dest1, src, n), dest1);
 	n = -1;
 	printf("bytes [n]  : %zu\n\n", n);
-	
+#ifdef linux
 	printf("strlcpy    : %zu [%s]\n", strlcpy(dest2, src, n), dest2);
+#endif
 	printf("ft_strlcpy : %zu [%s]\n\n", ft_strlcpy(dest1, src, n), dest1);
 
 	printf("bytes [n]  : %zu\n\n", n);
-	
+#ifdef linux
 	printf("strlcpy    : %zu [%s]\n", strlcpy(dest2, empt, n), dest2);
+#endif
 	printf("ft_strlcpy : %zu [%s]\n\n", ft_strlcpy(dest1, empt, n), dest1);
 	write(1, dest2, 15);
 	write(1, "\n", 1);

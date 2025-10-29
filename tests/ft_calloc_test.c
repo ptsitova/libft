@@ -6,7 +6,7 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/21 11:28:16 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/21 18:21:05 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/29 10:24:20 by ptsitova      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,13 +44,13 @@ int	ft_calloc_test()
 	
 	result = calloc(count, size);
 	printf("calloc   : %s\n", result);
-	replace_null_with_zero(result, count * size);
+	replace_null_with_zero(result, (count * size) - 1);
 	printf("check_sys: %s\n\n", (char *)result);
 	free(result);
 	
 	result = ft_calloc(count, size);
 	printf("ft_calloc: %s\n", result);
-	replace_null_with_zero(result, count * size);
+	replace_null_with_zero(result, (count * size) - 1);
 	printf("check_ft : %s\n", (char *)result);
 	free(result);
 	

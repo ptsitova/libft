@@ -6,7 +6,7 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/21 16:04:23 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/28 11:57:30 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/29 10:47:39 by ptsitova      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,12 +16,18 @@
 char	*ft_substr(char const *s, unsigned int start, size_t len)
 {
 	char			*mem;
-	const size_t	length_from_start_pos = ft_strlen(&s[start]);
+	const size_t	s_len = ft_strlen(s);
+	size_t			length_from_start_pos;
 	size_t			length_to_copy;
 
-	if (start >= ft_strlen(s))
+	length_from_start_pos = 0;
+	if (start >= s_len)
 	{
 		len = 0;
+	}
+	else
+	{
+		length_from_start_pos = ft_strlen(&s[start]);
 	}
 	length_to_copy = len;
 	if (length_from_start_pos <= len)
@@ -30,10 +36,8 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 	}
 	mem = malloc(length_to_copy + 1);
 	if (mem == NULL)
-	{
 		return (NULL);
-	}
 	ft_memcpy(mem, &s[start], length_to_copy);
-	mem[len] = '\0';
+	mem[length_to_copy] = '\0';
 	return (mem);
 }

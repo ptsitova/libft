@@ -6,7 +6,7 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/13 12:34:13 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/27 09:49:26 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/29 10:31:17 by ptsitova      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,8 +25,8 @@ int	ft_memcpy_test(void)
 	printf("start [src]: %s\n", str0 + 2);
 	printf("copied [n] : %d\n\n", n);
 	
-	memcpy(str0 + 2, str0, n * sizeof(char));
-	printf("memcpy     : %s\n", str0);
+	// memcpy(str0 + 2, str0, n * sizeof(char));
+	// printf("memcpy     : %s\n", str0);
 	ft_memcpy(str1 + 2, str1, n * sizeof(char));
 	printf("ft_memcpy  : %s\n\n", str1);
 	

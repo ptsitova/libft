@@ -6,7 +6,7 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/21 18:19:33 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/28 11:52:26 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/29 10:42:46 by ptsitova      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -67,20 +67,37 @@ void substr_length_longer_than_end_of_str()
 	free(source);
 }
 
-void substr_test()
+void substr_start_past_end_not_allocated()
 {
-	char 			*source	= strdup("hola");
-	unsigned int	start = 4294967295;
-	size_t			length = 0;
+	char 			*source	= strdup("abcdefghijklmnopqrstuvwxyz");
+	unsigned int	start = -1;
+	size_t			length = 10;
 	char			*result;
 
 	result = ft_substr(source, start, length);
-	printf("input    : [%s]\n", source);
+	printf("input    : [%s] - start is past end of the source outside of allocated space\n", source);
+	// .* = max length modifier for the string [source], that is defined by [length] >>> prints max [length] characters of the string [source]
 	printf("expected : [(null)]\n");
 	printf("ft_substr: [%s]\n\n", result);
+	printf("---\n\n");
 	free(result);
 	free(source);
 }
+
+// void substr_test()
+// {
+// 	char 			*source	= strdup("hola");
+// 	unsigned int	start = 4294967295;
+// 	size_t			length = 0;
+// 	char			*result;
+
+// 	result = ft_substr(source, start, length);
+// 	printf("input    : [%s]\n", source);
+// 	printf("expected : [(null)]\n");
+// 	printf("ft_substr: [%s]\n\n", result);
+// 	free(result);
+// 	free(source);
+// }
 
 int	ft_substr_test(void)
 {
@@ -90,7 +107,8 @@ int	ft_substr_test(void)
 	substr_basic();
 	substr_length_longer_than_end_of_str();
 	substr_start_past_end();
-	substr_test();
+	substr_start_past_end_not_allocated();
+	// substr_test();
 	
 	printf("------------------------------\n\n");
 	return (0);

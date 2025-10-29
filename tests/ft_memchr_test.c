@@ -6,7 +6,7 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/20 12:03:38 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/27 17:07:19 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/29 10:28:18 by ptsitova      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -52,7 +52,8 @@ int	ft_memchr_test(void)
 	printf("strchr       : %s\n", (char *)memchr(s, c, n));
 	printf("ft_strchr    : %s\n\n", (char *)ft_memchr(s, c, n));
 
-	char t[] = {0, 1, 2 ,3 ,4 ,5};
+	char t[] = {0, 1, 2, 3, 4, 5, 0};
+	
 	/* 1 */ if (ft_memchr(t, 0, 0) == NULL)
 	{
 		printf("good 1 - [%s]\n", (char *)ft_memchr(t, 0, 0));

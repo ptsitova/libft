@@ -6,7 +6,7 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/20 12:46:29 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/28 11:28:12 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/29 10:29:50 by ptsitova      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,8 +28,8 @@ static void	memcmp_basic()
 
 static void	memcmp_identical()
 {
-	const char	s1[] = "aaa";
-	const char	s2[] = "aaa";
+	const char	s1[6] = "aaa";
+	const char	s2[6] = "aaa";
 
 	printf("source [s1]: [%s] - identical memory bytes\n", s1);
 	printf("source [s2]: [%s]\n", s2);

@@ -6,7 +6,7 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/28 16:30:31 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/28 17:51:50 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/29 09:43:27 by ptsitova      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,15 +30,15 @@ void	ft_lstadd_back(t_list **lst, t_list *new)
 	current->next = new;
 }
 
-int	main(void)
-{
-	t_list	*list = ft_lstnew(ft_strdup("Hello"));
-	t_list	*last_node = ft_lstnew(ft_strdup("Should be last"));
+// int	main(void)
+// {
+// 	t_list	*list = ft_lstnew(ft_strdup("Hello"));
+// 	t_list	*last_node = ft_lstnew(ft_strdup("Should be last"));
 
-	list->next = ft_lstnew("Hello 2");
-	list->next->next = ft_lstnew("ABV");
+// 	list->next = ft_lstnew("Hello 2");
+// 	list->next->next = ft_lstnew("ABV");
 	
-	ft_lstadd_back(&list, last_node);
-	printf("Content of the last node: [%s]\n", (char *)last_node->content);
-	return (0);
-}
+// 	ft_lstadd_back(&list, last_node);
+// 	printf("Content of the last node: [%s]\n", (char *)last_node->content);
+// 	return (0);
+// }

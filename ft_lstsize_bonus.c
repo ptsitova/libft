@@ -6,7 +6,7 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/28 12:53:06 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/29 09:39:57 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/30 08:42:52 by ptsitova      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,7 +24,7 @@ int ft_lstsize(t_list *lst)
 	}
 	i = 0;
 	current = lst;
-	while (current->next != NULL)
+	while (current != NULL)
 	{
 		current = current->next;
 		i++;

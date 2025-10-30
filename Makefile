@@ -6,7 +6,7 @@
 #    By: ptsitova <ptsitova@student.codam.nl>         +#+                      #
 #                                                    +#+                       #
 #    Created: 2025/10/14 08:30:18 by ptsitova      #+#    #+#                  #
-#    Updated: 2025/10/29 21:29:51 by ptsitova      ########   odam.nl          #
+#    Updated: 2025/10/30 09:41:54 by ptsitova      ########   odam.nl          #
 #                                                                              #
 # **************************************************************************** #
 
@@ -38,7 +38,7 @@ OBJ = $(addprefix objects/, $(SRC:.c=.o))
 DEPS = $(OBJ:.o=.d)
 
 SRC_B = ft_lstnew_bonus.c ft_lstadd_front_bonus.c ft_lstlast_bonus.c ft_lstsize_bonus.c \
-ft_lstadd_back_bonus.c ft_lstdelone_bonus.c ft_lstclear_bonus.c 
+ft_lstadd_back_bonus.c ft_lstdelone_bonus.c ft_lstclear_bonus.c ft_lstiter_bonus.c ft_lstmap_bonus.c
 
 OBJ_B = $(addprefix objects/, $(SRC_B:.c=.o))
 DEPS_B = $(OBJ_B:.o=.d)

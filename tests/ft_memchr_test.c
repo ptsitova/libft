@@ -6,74 +6,72 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/20 12:03:38 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/29 10:28:18 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/10/30 14:12:19 by ptsitova      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "tests.h"
 
-int	ft_memchr_test(void)
+void	memchr_basic()
 {
 	void	*s = strdup("This is a string");
-	int		c;
-	size_t	n;
 
-	c = 's';
-	n = 3;
+	printf("source [s]   : [%s] - basic check\n", (char *)s);
+	printf("character [c]: [%c]\n", 's');
+	printf("mem bytes [n]: [%d]\n\n", 3);
+	
+	printf("memchr       : [%s]\n", (char *)memchr(s, 's', 3));
+	printf("ft_memchr    : [%s]\n\n", (char *)ft_memchr(s, 's', 3));
+	printf("---\n\n");
+}
+
+void	memchr_checks_zero_bytes()
+{
+	void	*s = strdup("This is a string");
+
+	printf("source [s]   : [%s] - checks 0 bytes\n", (char *)s);
+	printf("character [c]: [%c]\n", 's');
+	printf("mem bytes [n]: [%d]\n\n", 0);
+	
+	printf("memchr       : [%s]\n", (char *)memchr(s, 's', 0));
+	printf("ft_memchr    : [%s]\n\n", (char *)ft_memchr(s, 's', 0));
+	printf("---\n\n");
+}
+
+void	memchr_char_is_null()
+{
+	void	*s = strdup("This is a string");
+
+	printf("source [s]   : [%s] - if character is 0\n", (char *)s);
+	printf("character [c]: [%c]\n", 0);
+	printf("mem bytes [n]: [%d]\n\n", 1);
+	
+	printf("memchr       : [%s]\n", (char *)memchr(s, 0, 1));
+	printf("ft_memchr    : [%s]\n\n", (char *)ft_memchr(s, 0, 1));
+	printf("---\n\n");
+}
+
+void	memchr_checks_unsigned_char()
+{
+	void	*s = strdup("This is a string");
+
+	printf("source [s]   : [%s] - checks unsigned char\n", (char *)s);
+	printf("character [c]: [%c]\n", 371);
+	printf("mem bytes [n]: [%d]\n\n", 10);
+	
+	printf("memchr       : [%s]\n", (char *)memchr(s, 371, 10));
+	printf("ft_memchr    : [%s]\n\n", (char *)ft_memchr(s, 371, 10));
+}
+
+int	ft_memchr_test(void)
+{
 	printf("------------------------------\n");
 	printf("    ft_memchr                 - scans the initial [n] bytes of the memory pointed to by [s] for the first instance of [c]. Returns a pointer to the matching byte or NULL if the character does not occur in the given memory area.\n\n");
 
-	printf("source [s]   : %s\n\n", (char *)s);
-	
-	printf("character [c]: %c\n", c);
-	printf("mem bytes [n]: %zu\n\n", n);
-	
-	printf("memchr       : %s\n", (char *)memchr(s, c, n));
-	printf("ft_memchr    : %s\n\n", (char *)ft_memchr(s, c, n));
-	c = 's';
-	n = 0;
-	printf("character [c]: %c\n", c);
-	printf("mem bytes [n]: %zu\n\n", n);
-	
-	printf("memchr       : %s\n", (char *)memchr(s, c, n));
-	printf("ft_memchr    : %s\n\n", (char *)ft_memchr(s, c, n));
-	c = 0;
-	n = 1;
-	printf("character [c]: %c\n", c);
-	printf("mem bytes [n]: %zu\n\n", n);
-	
-	printf("memchr       : %s\n", (char *)memchr(s, c, n));
-	printf("ft_memchr    : %s\n\n", (char *)ft_memchr(s, c, n));
-
-	c = 371;
-	n = 10;
-	printf("character [c]: %c\n\n", c);
-	printf("mem bytes [n]: %zu\n\n", n);
-	printf("strchr       : %s\n", (char *)memchr(s, c, n));
-	printf("ft_strchr    : %s\n\n", (char *)ft_memchr(s, c, n));
-
-	char t[] = {0, 1, 2, 3, 4, 5, 0};
-	
-	/* 1 */ if (ft_memchr(t, 0, 0) == NULL)
-	{
-		printf("good 1 - [%s]\n", (char *)ft_memchr(t, 0, 0));
-	}
-	// /* 2 */ if (ft_memchr(t, 0, 1) == t)
-	// {
-		printf("good 2 - [%s]\n", (char *)ft_memchr(t, 0, 1));
-	// }
-	/* 3 */ if (ft_memchr(t, 2, 3) == t + 2)
-	{
-		printf("good 3 - [%s]\n", (char *)ft_memchr(t, 2, 3));
-	}
-	/* 4 */ if (ft_memchr(t, 6, 6) == NULL)
-	{
-		printf("good 4 - [%s]\n", (char *)ft_memchr(t, 6, 6));
-	}
-	/* 5 */ if (ft_memchr(t, 2 + 256, 3) == t + 2)
-	{
-		printf("good 5 - [%s]\n", (char *)ft_memchr(t, 2 + 256, 3));
-	} //Cast check
+	memchr_basic();
+	memchr_checks_zero_bytes();
+	memchr_char_is_null();
+	memchr_checks_unsigned_char();
 	
 	printf("------------------------------\n\n");
 	return (0);

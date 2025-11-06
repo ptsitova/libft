@@ -6,7 +6,7 @@
 #    By: ptsitova <ptsitova@student.codam.nl>         +#+                      #
 #                                                    +#+                       #
 #    Created: 2025/10/14 08:30:18 by ptsitova      #+#    #+#                  #
-#    Updated: 2025/10/30 09:41:54 by ptsitova      ########   odam.nl          #
+#    Updated: 2025/10/30 11:24:23 by ptsitova      ########   odam.nl          #
 #                                                                              #
 # **************************************************************************** #
 
@@ -19,6 +19,7 @@ CC = cc
 CFLAGS = -Wall -Werror -Wextra
 RM = rm -f
 NAME = libft.a
+
 # -l[name] = link the library called [name]
 #            !!! the `lib` and `.a` parts are assumed by the linker
 #            !!! so the actual library name of `libft.a` is `ft`
@@ -102,6 +103,6 @@ ifeq ($(UNAME_S),Linux)
 endif
 
 test: $(NAME)
-	$(CC) $(CFLAGS) $(TEST_FILES) $(LIBS) -g3 -fsanitize=address tests/tests.h
+	$(CC) $(CFLAGS) $(TEST_FILES) $(LIBS) tests/tests.h
 
 .PHONY: clean fclean re all

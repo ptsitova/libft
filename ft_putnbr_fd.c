@@ -6,14 +6,13 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/24 14:01:00 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/24 14:19:04 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/11/13 09:02:12 by ptsitova      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
 #include <unistd.h>
 
-void	when_nb_is_positive(long nb, int length, char *str)
+static void	when_nb_is_positive(long nb, int length, char *str)
 {
 	int		mod;
 	int		div;
@@ -28,7 +27,7 @@ void	when_nb_is_positive(long nb, int length, char *str)
 	{
 		mod = nb % 10;
 		div = nb / 10;
-		str[i - 1] = mod + 48;
+		str[i - 1] = mod + '0';
 		nb = div;
 		i--;
 	}

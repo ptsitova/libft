@@ -6,7 +6,7 @@
 /*   By: ptsitova <ptsitova@student.codam.nl>         +#+                     */
 /*                                                   +#+                      */
 /*   Created: 2025/10/21 18:19:33 by ptsitova      #+#    #+#                 */
-/*   Updated: 2025/10/29 10:42:46 by ptsitova      ########   odam.nl         */
+/*   Updated: 2025/11/13 09:21:50 by ptsitova      ########   odam.nl         */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,7 @@ void substr_start_past_end()
 	result = ft_substr(source, start, length);
 	printf("input    : [%s] - start is past end of the source\n", source);
 	// .* = max length modifier for the string [source], that is defined by [length] >>> prints max [length] characters of the string [source]
-	printf("expected : [(null)]\n");
+	printf("expected : []\n");
 	printf("ft_substr: [%s]\n\n", result);
 	printf("---\n\n");
 	free(result);
@@ -77,7 +77,7 @@ void substr_start_past_end_not_allocated()
 	result = ft_substr(source, start, length);
 	printf("input    : [%s] - start is past end of the source outside of allocated space\n", source);
 	// .* = max length modifier for the string [source], that is defined by [length] >>> prints max [length] characters of the string [source]
-	printf("expected : [(null)]\n");
+	printf("expected : []\n");
 	printf("ft_substr: [%s]\n\n", result);
 	printf("---\n\n");
 	free(result);

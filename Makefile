@@ -6,26 +6,20 @@
 #    By: ptsitova <ptsitova@student.codam.nl>         +#+                      #
 #                                                    +#+                       #
 #    Created: 2025/10/14 08:30:18 by ptsitova      #+#    #+#                  #
-#    Updated: 2025/10/30 11:24:23 by ptsitova      ########   odam.nl          #
+#    Updated: 2025/11/13 09:19:59 by ptsitova      ########   odam.nl          #
 #                                                                              #
 # **************************************************************************** #
-
-# $@	- target name
-# $?	- all prerequisites newer than the target
-# $^	- all prerequisites
-# $<	- first prerequisite
 
 CC = cc
 CFLAGS = -Wall -Werror -Wextra
 RM = rm -f
 NAME = libft.a
-
 # -l[name] = link the library called [name]
 #            !!! the `lib` and `.a` parts are assumed by the linker
 #            !!! so the actual library name of `libft.a` is `ft`
 # -L[path] = the search path for where the compiler can search for libraries
 # -I[path] = the search path for where the compiler can search for header files
-LIBS = libft.h -I. -lft -L.
+LIBS = -I. -lft -L.
 
 SRC = ft_atoi.c ft_bzero.c ft_calloc.c ft_isalnum.c ft_isalpha.c ft_isascii.c ft_isdigit.c ft_isprint.c ft_itoa.c \
 ft_memchr.c ft_memcmp.c ft_memcpy.c ft_memmove.c ft_memset.c \
@@ -70,8 +64,7 @@ objects/:
 # -c = suppress message that archive was created
 # -s = create symbol table. It is sort of a table of contents for easier lookup where things are
 # -v = verbose version of an operation, display additional information, such as filenames processed
-$(NAME) : $(OBJ)
-	echo "NAME target"
+$(NAME): $(OBJ)
 	ar -rcsv $@ $^
 
 bonus: $(OBJ_B) | $(NAME)
@@ -84,7 +77,6 @@ clean:
 	$(RM) $(OBJ_B)
 	$(RM) $(DEPS_B)
 	$(RM) -r objects/
-	$(RM) libft.h.gch
 	$(RM) bonus
 
 fclean: clean
@@ -102,7 +94,12 @@ ifeq ($(UNAME_S),Linux)
 	LIBS += -lbsd
 endif
 
-test: $(NAME)
-	$(CC) $(CFLAGS) $(TEST_FILES) $(LIBS) tests/tests.h
+tests: $(NAME)
+	$(CC) $(CFLAGS) $(TEST_FILES) $(LIBS)
 
 .PHONY: clean fclean re all
+
+# $@	- target name
+# $?	- all prerequisites newer than the target
+# $^	- all prerequisites
+# $<	- first prerequisite
